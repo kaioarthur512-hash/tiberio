@@ -1,32 +1,37 @@
 // ============================================
 // PRODUTOS DO SITE
 // ============================================
+// Para adicionar um item, copie um bloco { ... }, cole abaixo e troque os dados.
 // preco: use só o número (exemplo: 100). Sem preço definido, use null
 // e o site mostra "Consulte o valor".
+// As fotos ficam na pasta img.
 
-// KIT DA ABERTURA
-const kit = {
-    nome: "Kit Rosa Completo",
-    precoKit: 100,
-    precoComBaloes: 140
-};
-
-// PEÇAS TOCÁVEIS DA FOTO
-// id: precisa ser igual ao desenho da peça no index.html (p-arco, p-grande...).
-// alugar: nome que entra no pedido quando a pessoa quer só aquela peça.
-const pecasDaFoto = [
-    { id: "arco", lista: "1 arco 50x50", nome: "Arco 50x50", texto: "O aro dourado que fica no fundo da mesa. Vem 1 no kit.", alugar: "Arco 50x50", preco: null },
-    { id: "grande", lista: "1 boleira grande", nome: "Boleira grande", texto: "Fica no centro da mesa, para o bolo. Vem 1 no kit.", alugar: "Boleira grande", preco: null },
-    { id: "pequena", lista: "2 boleiras pequenas", nome: "Boleira pequena", texto: "Para levantar os doces dos lados do bolo. Vêm 2 no kit.", alugar: "Boleira pequena", preco: null },
-    { id: "bandeja", lista: "2 bandejas", nome: "Bandeja", texto: "Para servir os doces na frente da mesa. Vêm 2 no kit.", alugar: "Bandeja", preco: null },
-    { id: "baloes", lista: "Balões, à parte", nome: "Balões", texto: "Não vêm no kit de R$ 100. Com eles, o kit completo sai por R$ 140.", comBaloes: true }
+const kits = [
+    {
+        nome: "Kit Rosa Completo",
+        descricao: "Kit festa na mesa, para aniversários, chás de bebê e comemorações.",
+        foto: "img/kit-rosa.jpg",
+        itens: ["1 arco 50x50", "1 boleira grande", "2 boleiras pequenas", "2 bandejas"],
+        aviso: "Mesa e flores aparecem na foto, mas não estão na lista do kit. Consulte se quiser incluir.",
+        opcoes: [
+            { nome: "Só o kit", preco: 100 },
+            { nome: "Kit com balões", preco: 140 }
+        ]
+    }
 ];
 
-// PEÇAS AVULSAS
-// opcoes: cada uma vira um botão. "nome" é o que aparece no pedido.
 const pecas = [
-    { nome: "Arco de balões", descricao: "Para o fundo da mesa ou do painel.", foto: "img/arco-baloes.jpg", opcoes: [{ nome: "Arco de balões", preco: null }] },
-    { nome: "Cilindro", descricao: "Apoio para o bolo, os doces e as flores.", foto: "img/cilindros.jpg", opcoes: [{ nome: "Cilindro", preco: null }] },
-    { nome: "Boleira", descricao: "Em dois tamanhos.", foto: "img/boleiras.jpg", opcoes: [{ nome: "Boleira grande", botao: "Grande", preco: null }, { nome: "Boleira pequena", botao: "Pequena", preco: null }] },
-    { nome: "Bandeja", descricao: "Para servir e expor os doces.", foto: "img/bandejas.jpg", opcoes: [{ nome: "Bandeja", preco: null }] }
+    { nome: "Arco de balões", descricao: "Para o fundo da mesa ou do painel.", foto: "img/arco-baloes.jpg", preco: null },
+    { nome: "Cilindro", descricao: "Apoio para o bolo, os doces e as flores.", foto: "img/cilindros.jpg", preco: null },
+    { nome: "Boleira", descricao: "Grande ou pequena. Diga o tamanho nas observações.", foto: "img/boleiras.jpg", preco: null },
+    { nome: "Bandeja", descricao: "Para servir e expor os doces.", foto: "img/bandejas.jpg", preco: null }
+];
+
+// Cores do arco de balões do início do site.
+const paletas = [
+    { nome: "Rosa", cores: ["#f0447f", "#f98bb0", "#fcc4d6", "#d81b60", "#ffe3ec"] },
+    { nome: "Candy", cores: ["#f7a1bd", "#5fcac6", "#b48be0", "#f7e267", "#d9a441"] },
+    { nome: "Azul", cores: ["#2f7fd6", "#8cc4f2", "#d7ebfb", "#1d4f9c", "#ffffff"] },
+    { nome: "Verde", cores: ["#3f8f5b", "#9ccb8f", "#dcedd2", "#25623c", "#d9a441"] },
+    { nome: "Tibério", cores: ["#e0186c", "#12a3a8", "#6a1b9a", "#ff8a1f", "#24105c"] }
 ];
