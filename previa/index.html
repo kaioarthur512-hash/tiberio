@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tibério Decoração e Eventos | Aluguel de decoração para festas</title>
+    <meta name="description" content="Aluguel de kits, arcos, cilindros, boleiras e bandejas para festas. Pegue e monte ou peça a montagem. Orçamento pelo WhatsApp (62) 99691-0275.">
+    <!-- Prévia: não aparece no Google. Tirar esta linha ao publicar. -->
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/png" href="img/favicon-96.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preload" href="fontes/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+        <a href="#inicio" class="logo" aria-label="Tibério, voltar ao início">
+            <img src="img/logo-tiberio.jpg" alt="" width="480" height="453">
+        </a>
+        <button type="button" class="menu-botao" id="menuBotao" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav class="menu" id="menu" aria-label="Principal">
+            <a href="#kit">Preço do kit</a>
+            <a href="#pecas">Peças avulsas</a>
+            <a href="#montagem">Quem monta</a>
+            <a href="#pedido">Meu pedido <span class="contador" hidden></span></a>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- ABERTURA: FOTO TOCÁVEL -->
+        <section class="abertura" id="inicio">
+            <div class="abertura-titulo">
+                <h1>Alugue esta decoração para a sua festa</h1>
+                <p>Este é o Kit Rosa Completo. Toque em uma peça para ver o que vem nele.</p>
+            </div>
+
+            <div class="foto" id="foto">
+                <img src="img/kit-rosa.jpg" alt="Mesa branca com o Kit Rosa: aro dourado, três boleiras e duas bandejas cor-de-rosa, arco de balões e flores" width="1120" height="920" fetchpriority="high">
+
+                <!-- Contorno de cada peça, na mesma medida da foto (1120 x 920) -->
+                <svg viewBox="0 0 1120 920" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <defs>
+                        <g id="p-arco">
+                            <path d="M206 236A188 188 0 1 0 464 -6" fill="none" stroke="currentColor" stroke-width="15"/>
+                            <path d="M354 338l4 90M434 338l5 72M358 430c4-20 60-22 68-8M358 430c6 16 50 18 72 8" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round"/>
+                        </g>
+                        <path id="p-grande" d="M421 428C421 405 470 395 523 395S625 405 625 426C622 445 590 455 560 458L573 488Q560 499 523 499 480 499 473 490L487 458C450 453 421 445 421 428Z"/>
+                        <g id="p-pequena">
+                            <path d="M160 440C160 420 205 410 252 410S345 420 345 438C343 455 315 465 285 468L316 515Q300 534 262 534 232 534 221 520L238 468C190 465 160 455 160 440Z"/>
+                            <path d="M638 468C640 447 690 437 738 438S838 455 838 475C836 495 800 507 765 508L796 565Q785 584 733 584 680 583 670 565L712 506C670 500 638 488 638 468Z"/>
+                        </g>
+                        <g id="p-bandeja">
+                            <ellipse cx="356" cy="553" rx="94" ry="40"/>
+                            <ellipse cx="560" cy="581" rx="103" ry="46"/>
+                        </g>
+                        <g id="p-baloes">
+                            <circle cx="70" cy="66" r="34"/><circle cx="140" cy="47" r="46"/><circle cx="205" cy="8" r="38"/><circle cx="277" cy="2" r="42"/><circle cx="340" cy="37" r="40"/><circle cx="380" cy="-10" r="32"/><circle cx="430" cy="15" r="35"/><circle cx="395" cy="46" r="22"/><circle cx="110" cy="130" r="49"/><circle cx="202" cy="117" r="45"/><circle cx="262" cy="75" r="45"/><circle cx="267" cy="118" r="26"/><circle cx="38" cy="143" r="38"/><circle cx="85" cy="213" r="46"/><circle cx="175" cy="201" r="49"/><circle cx="230" cy="177" r="26"/><circle cx="12" cy="214" r="44"/><circle cx="190" cy="255" r="20"/><circle cx="47" cy="287" r="46"/><circle cx="135" cy="280" r="44"/><circle cx="0" cy="325" r="24"/><circle cx="50" cy="370" r="46"/><circle cx="127" cy="352" r="47"/><circle cx="0" cy="400" r="22"/><circle cx="98" cy="408" r="24"/><circle cx="50" cy="443" r="47"/>
+                        </g>
+                        <mask id="recorte" maskUnits="userSpaceOnUse" x="0" y="0" width="1120" height="920">
+                            <rect width="1120" height="920" fill="#fff"/>
+                            <g class="recortes" id="recortes"></g>
+                        </mask>
+                        <filter id="contorno" filterUnits="userSpaceOnUse" x="0" y="0" width="1120" height="920">
+                            <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="gordo"/>
+                            <feFlood flood-color="#ffd21f"/>
+                            <feComposite in2="gordo" operator="in"/>
+                            <feComposite in2="SourceAlpha" operator="out"/>
+                        </filter>
+                    </defs>
+                    <rect class="sombra" width="1120" height="920" mask="url(#recorte)"/>
+                    <g id="contornos"></g>
+                    <g id="alvos"></g>
+                </svg>
+            </div>
+
+            <div class="abertura-lista">
+                <ul id="listaPecas" aria-label="O que aparece na foto"></ul>
+                <div class="detalhe" id="detalhe" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- PREÇO DO KIT -->
+        <section class="kit" id="kit">
+            <div class="miolo">
+                <div class="kit-titulo">
+                    <h2>Quanto custa o Kit Rosa</h2>
+                    <p>Arco 50x50, 1 boleira grande, 2 boleiras pequenas e 2 bandejas. Para aniversários, chás de bebê e comemorações.</p>
+                </div>
+                <div class="precos">
+                    <div class="preco">
+                        <h3>Só o kit</h3>
+                        <p class="valor" data-valor="precoKit"></p>
+                        <button type="button" class="botao botao-branco" data-kit="precoKit">Adicionar ao pedido</button>
+                    </div>
+                    <div class="preco">
+                        <h3>Kit com balões</h3>
+                        <p class="valor" data-valor="precoComBaloes"></p>
+                        <button type="button" class="botao botao-branco" data-kit="precoComBaloes">Adicionar ao pedido</button>
+                    </div>
+                </div>
+                <p class="aviso">A mesa e as flores aparecem na foto, mas não estão na lista do kit. Se quiser incluir, consulte.</p>
+            </div>
+        </section>
+
+        <!-- PEÇAS AVULSAS: os produtos ficam em js/produtos.js -->
+        <section class="secao" id="pecas">
+            <div class="miolo">
+                <h2>Precisa só de uma parte?</h2>
+                <p class="abre">Alugue as peças separadas. O valor você confirma pelo WhatsApp.</p>
+                <div class="pecas" id="gradePecas"></div>
+                <p class="aviso">Imagens ilustrativas. Confirme modelos e cores pelo WhatsApp.</p>
+                <noscript><p>Para ver as peças, ative o JavaScript ou chame no WhatsApp: (62) 99691-0275.</p></noscript>
+            </div>
+        </section>
+
+        <!-- QUEM MONTA -->
+        <section class="montagem" id="montagem">
+            <figure>
+                <img src="img/montagem.jpg" alt="Decoração montada com arco de balões coloridos, cilindros e bolo" width="780" height="1400" loading="lazy">
+                <figcaption>Imagem ilustrativa</figcaption>
+            </figure>
+            <div class="montagem-texto">
+                <h2>Você monta ou a gente monta</h2>
+                <h3>Pegue e Monte</h3>
+                <p>Você aluga as peças e monta a decoração no seu tempo.</p>
+                <button type="button" class="botao" data-modo="Pegue e Monte">Eu mesmo monto</button>
+                <h3>Montagem pela Tibério</h3>
+                <p>Conte onde e quando vai ser a festa. O valor da montagem entra no orçamento.</p>
+                <button type="button" class="botao" data-modo="Montagem pela Tibério">Quero que montem</button>
+            </div>
+        </section>
+
+        <!-- PEDIDO -->
+        <section class="secao" id="pedido">
+            <div class="miolo pedido">
+                <div class="pedido-lista">
+                    <h2>Seu pedido</h2>
+                    <p id="pedidoVazio">Nenhum item ainda. <a href="#kit">Adicione o Kit Rosa</a> ou <a href="#pecas">escolha peças avulsas</a>. Também dá para enviar só a data e pedir uma sugestão.</p>
+                    <ul id="pedidoItens"></ul>
+                    <p class="total" id="pedidoTotal" aria-live="polite"></p>
+                </div>
+
+                <form id="formulario">
+                    <label>Seu nome
+                        <input type="text" name="nome" autocomplete="name" required>
+                    </label>
+                    <label>Data da festa
+                        <input type="date" name="data" required>
+                    </label>
+                    <label>Tipo de festa
+                        <select name="tipo">
+                            <option>Aniversário</option>
+                            <option>Chá de bebê</option>
+                            <option>Outro evento</option>
+                        </select>
+                    </label>
+                    <label>Quem monta
+                        <select name="modo">
+                            <option>Pegue e Monte</option>
+                            <option>Montagem pela Tibério</option>
+                        </select>
+                    </label>
+                    <label class="largo" id="campoLocal" hidden>Bairro e cidade da festa
+                        <input type="text" name="local">
+                    </label>
+                    <label class="largo">Tema, cores ou observações (opcional)
+                        <textarea name="obs" rows="3"></textarea>
+                    </label>
+                    <div class="largo">
+                        <button type="submit" class="botao botao-whats">Enviar pedido pelo WhatsApp</button>
+                        <p class="aviso">Abre a conversa com a mensagem pronta. A data só fica reservada depois que a Tibério confirmar.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape" id="rodape">
+        <div class="miolo">
+            <div>
+                <p class="rodape-nome">Tibério Decoração e Eventos</p>
+                <p>Ficou com dúvida? <a class="whats" href="https://wa.me/5562996910275" target="_blank" rel="noopener">Chame no WhatsApp (62) 99691-0275</a></p>
+            </div>
+            <p class="credito">© <span id="ano">2026</span> Tibério. Site criado por <a href="https://clicnext.com.br" target="_blank" rel="noopener">ClicNext</a></p>
+        </div>
+    </footer>
+
+    <a href="#pedido" class="ver-pedido" id="verPedido" hidden>Ver pedido (<span class="contador"></span>)</a>
+
+    <script src="js/produtos.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
