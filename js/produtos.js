@@ -9,12 +9,24 @@
 // fotos: a primeira aparece grande; as outras viram miniaturas para tocar.
 const kits = [
     {
-        nome: "Kit Rosa Completo",
-        descricao: "Kit festa na mesa, para aniversários, chás de bebê e comemorações.",
+        nome: "Kit Festa na Mesa",
+        descricao: "O kit rosa completo, para aniversários, chás de bebê e comemorações.",
+        fotos: [
+            { arquivo: "img/kit-rosa.jpg", legenda: "Kit montado com balões" }
+        ],
+        itens: ["1 arco 50x50", "1 boleira grande", "2 boleiras pequenas", "2 bandejas"],
+        aviso: "Mesa, vaso e flores aparecem na foto, mas não estão na lista do kit. Consulte se quiser incluir.",
+        opcoes: [
+            { nome: "Só o kit", preco: 100 },
+            { nome: "Kit com balões", preco: 140 }
+        ]
+    },
+    {
+        nome: "Kit Rosa",
+        descricao: "Arco, boleiras, bandejas e vaso para a mesa do bolo.",
         fotos: [
             { arquivo: "img/kit-rosa-com-baloes.jpg", legenda: "Kit com balões" },
-            { arquivo: "img/kit-rosa-so-kit.jpg", legenda: "Só o kit, sem balões" },
-            { arquivo: "img/kit-rosa.jpg", legenda: "Kit em mesa redonda, com balões" }
+            { arquivo: "img/kit-rosa-so-kit.jpg", legenda: "Só o kit, sem balões" }
         ],
         itens: ["1 arco de mesa", "1 boleira grande", "2 boleiras pequenas", "2 bandejas", "1 vaso"],
         aviso: "Mesa, toalha e flores aparecem na foto, mas não estão na lista do kit. Consulte se quiser incluir.",
@@ -31,9 +43,10 @@ const kits = [
             { arquivo: "img/arcos-dourados.jpg", legenda: "As peças sem as capas" }
         ],
         itens: ["1 arco romano", "1 arco redondo", "1 cilindro grande", "1 cilindro médio", "1 cilindro pequeno", "Capas das peças"],
-        aviso: "Balões à parte. Boleiras, flores e enfeites da foto não estão na lista do kit. Consulte os valores e as cores de capa.",
+        aviso: "Boleiras, flores e enfeites da foto não estão na lista do kit. Consulte os valores e as cores de capa.",
         opcoes: [
-            { nome: "Kit completo", preco: 260 }
+            { nome: "Só o kit", preco: 260 },
+            { nome: "Kit com balões", preco: 300 }
         ]
     }
 ];
@@ -55,7 +68,7 @@ const pecas = [
     { nome: "Par de boleiras pequenas", descricao: "Duas boleiras rosa para os doces.", foto: "img/boleiras-pequenas.jpg", preco: 10 },
     { nome: "Par de bandejas", descricao: "Duas bandejas rosa para os doces.", foto: "img/bandejas-rosa.jpg", preco: 10 },
     { nome: "Vaso", descricao: "Vaso rosa. Consulte se quiser com flores.", foto: "img/vaso.jpg", preco: 10 },
-    { nome: "Arco de balões", descricao: "Para o Kit Rosa, os balões custam R$ 40. Para outras peças, consulte.", foto: "img/arco-baloes.jpg", preco: null }
+    { nome: "Arco de balões", descricao: "Balões à parte, para acrescentar à sua decoração.", foto: "img/arco-baloes.jpg", preco: 40 }
 ];
 
 // Cores do arco de balões do início do site.

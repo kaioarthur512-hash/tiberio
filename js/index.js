@@ -130,7 +130,7 @@ buscar("#painel-kits").innerHTML = kits.map((kit) => `
         <div class="kit-photos">
             <img class="kit-main" src="${kit.fotos[0].arquivo}" alt="${kit.nome}: ${kit.fotos[0].legenda}" width="864" height="900">
             <p class="kit-caption" aria-live="polite">${kit.fotos[0].legenda}</p>
-            <div class="kit-thumbs">
+            <div class="kit-thumbs"${kit.fotos.length < 2 ? " hidden" : ""}>
                 ${kit.fotos.map((foto, i) => `<button type="button" data-photo="${foto.arquivo}" data-caption="${foto.legenda}" data-kit="${kit.nome}" aria-pressed="${i === 0}" aria-label="Ver foto: ${foto.legenda}"><img src="${foto.arquivo}" alt="" width="84" height="84" loading="lazy"></button>`).join("")}
             </div>
         </div>
