@@ -127,7 +127,13 @@ const botaoAdicionar = (nome, preco, texto) =>
 
 buscar("#painel-kits").innerHTML = kits.map((kit) => `
     <article class="kit">
-        <img src="${kit.foto}" alt="${kit.nome} montado">
+        <div class="kit-photos">
+            <img class="kit-main" src="${kit.fotos[0].arquivo}" alt="${kit.nome}: ${kit.fotos[0].legenda}" width="864" height="900">
+            <p class="kit-caption" aria-live="polite">${kit.fotos[0].legenda}</p>
+            <div class="kit-thumbs">
+                ${kit.fotos.map((foto, i) => `<button type="button" data-photo="${foto.arquivo}" data-caption="${foto.legenda}" data-kit="${kit.nome}" aria-pressed="${i === 0}" aria-label="Ver foto: ${foto.legenda}"><img src="${foto.arquivo}" alt="" width="84" height="84" loading="lazy"></button>`).join("")}
+            </div>
+        </div>
         <div class="kit-info">
             <h3>${kit.nome}</h3>
             <p>${kit.descricao}</p>
@@ -148,8 +154,11 @@ buscar("#pieceGrid").innerHTML = pecas.map((peca) => `
         <img src="${peca.foto}" alt="${peca.nome}" loading="lazy">
         <h3>${peca.nome}</h3>
         <p>${peca.descricao}</p>
-        <p class="piece-price">${precoTexto(peca.preco)}</p>
-        ${botaoAdicionar(peca.nome, peca.preco, "Adicionar")}
+        ${peca.tamanhos
+            ? `<div class="piece-sizes">${peca.tamanhos.map((tamanho) =>
+                botaoAdicionar(`${peca.nome} ${tamanho.nome.toLowerCase()}`, tamanho.preco, `${tamanho.nome}: ${precoTexto(tamanho.preco)}`)).join("")}</div>`
+            : `<p class="piece-price">${precoTexto(peca.preco)}</p>
+               ${botaoAdicionar(peca.nome, peca.preco, "Adicionar")}`}
     </article>`).join("");
 
 const abas = document.querySelectorAll(".tab");
@@ -233,9 +242,21 @@ document.addEventListener("click", (evento) => {
     if (adicionar) {
         const preco = adicionar.dataset.price;
         mudarQuantidade(adicionar.dataset.add, 1, preco === "" ? null : Number(preco));
+        adicionar.dataset.texto ||= adicionar.textContent;
         adicionar.textContent = "Adicionado";
         clearTimeout(adicionar.espera);
-        adicionar.espera = setTimeout(() => { adicionar.textContent = "Adicionar"; }, 1500);
+        adicionar.espera = setTimeout(() => { adicionar.textContent = adicionar.dataset.texto; }, 1500);
+    }
+
+    const miniatura = evento.target.closest("[data-photo]");
+    if (miniatura) {
+        const { photo, caption, kit } = miniatura.dataset;
+        const caixa = miniatura.closest(".kit-photos");
+        const grande = caixa.querySelector(".kit-main");
+        grande.src = photo;
+        grande.alt = `${kit}: ${caption}`;
+        caixa.querySelector(".kit-caption").textContent = caption;
+        caixa.querySelectorAll("[data-photo]").forEach((outra) => outra.setAttribute("aria-pressed", outra === miniatura));
     }
 
     const quantidade = evento.target.closest("[data-change]");
