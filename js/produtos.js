@@ -9,19 +9,6 @@
 // fotos: a primeira aparece grande; as outras viram miniaturas para tocar.
 const kits = [
     {
-        nome: "Kit Festa na Mesa",
-        descricao: "O kit rosa completo, para aniversários, chás de bebê e comemorações.",
-        fotos: [
-            { arquivo: "img/kit-rosa.jpg", legenda: "Kit montado com balões" }
-        ],
-        itens: ["1 arco 50x50", "1 boleira grande", "2 boleiras pequenas", "2 bandejas"],
-        aviso: "Mesa, vaso e flores aparecem na foto, mas não estão na lista do kit. Consulte se quiser incluir.",
-        opcoes: [
-            { nome: "Só o kit", preco: 100 },
-            { nome: "Kit com balões", preco: 140 }
-        ]
-    },
-    {
         nome: "Kit Rosa",
         descricao: "Arco, boleiras, bandejas e vaso para a mesa do bolo.",
         fotos: [
@@ -66,7 +53,7 @@ const pecas = [
     { nome: "Arco de mesa", descricao: "Aro dourado para colocar em cima da mesa.", foto: "img/arco-de-mesa.jpg", preco: 50 },
     { nome: "Boleira grande", descricao: "Uma boleira rosa para o bolo.", foto: "img/boleira-grande.jpg", preco: 10 },
     { nome: "Par de boleiras pequenas", descricao: "Duas boleiras rosa para os doces.", foto: "img/boleiras-pequenas.jpg", preco: 10 },
-    { nome: "Par de bandejas", descricao: "Duas bandejas rosa para os doces.", foto: "img/bandejas-rosa.jpg", preco: 10 },
+    { nome: "Par de bandejas", descricao: "Duas bandejas para os doces.", foto: "img/bandejas-rosa.jpg", preco: 10 },
     { nome: "Vaso", descricao: "Vaso rosa. Consulte se quiser com flores.", foto: "img/vaso.jpg", preco: 10 },
     { nome: "Arco de balões", descricao: "Balões à parte, para acrescentar à sua decoração.", foto: "img/arco-baloes.jpg", preco: 40 }
 ];
