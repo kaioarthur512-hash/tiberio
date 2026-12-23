@@ -110,9 +110,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .kit { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; }
 .kit + .kit { margin-top: 64px; }
 /* O recorte em arco repete o formato das peças */
-.kit-main { width: 100%; aspect-ratio: .98; object-fit: cover; border-radius: 300px 300px 12px 12px; }
+.kit-main { width: 100%; aspect-ratio: .98; object-fit: cover; border-radius: 300px 300px 12px 12px; object-position: 0 50%; }
 .kit-caption { margin-top: 12px; font-size: 16px; }
 .kit-thumbs { display: flex; gap: 10px; margin-top: 10px; }
+.kit-thumbs[hidden] { display: none; }
 .kit-thumbs button { padding: 0; width: 84px; height: 84px; border: 3px solid transparent; border-radius: 12px; overflow: hidden; background: none; cursor: pointer; transition: border-color .25s; }
 .kit-thumbs button:hover { border-color: var(--roxo); }
 .kit-thumbs button[aria-pressed="true"] { border-color: var(--pink); }
