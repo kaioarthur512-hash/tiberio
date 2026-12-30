@@ -15,8 +15,8 @@ const kits = [
             { arquivo: "img/kit-rosa-com-baloes.jpg", legenda: "Kit com balões" },
             { arquivo: "img/kit-rosa-so-kit.jpg", legenda: "Só o kit, sem balões" }
         ],
-        itens: ["1 arco de mesa", "1 boleira grande", "2 boleiras pequenas", "2 bandejas", "1 vaso"],
-        aviso: "Mesa, toalha e flores aparecem na foto, mas não estão na lista do kit. Consulte se quiser incluir.",
+        itens: ["1 mini arco de mesa, 50 x 50 cm", "1 boleira grande", "2 boleiras pequenas", "2 bandejas", "1 vaso com flores"],
+        aviso: "Mesa e toalha aparecem na foto, mas não estão na lista do kit. Consulte se quiser incluir.",
         opcoes: [
             { nome: "Só o kit", preco: 90 },
             { nome: "Kit com balões", preco: 130 }
@@ -30,32 +30,31 @@ const kits = [
             { arquivo: "img/arcos-dourados.jpg", legenda: "As peças sem as capas" }
         ],
         itens: ["1 arco romano", "1 arco redondo", "1 cilindro grande", "1 cilindro médio", "1 cilindro pequeno", "Capas das peças"],
-        aviso: "Boleiras, flores e enfeites da foto não estão na lista do kit. Consulte os valores e as cores de capa.",
+        aviso: "Temos capas em várias cores e também personalizadas. Balões, boleiras, flores e enfeites da foto não estão na lista do kit. Consulte os valores.",
         opcoes: [
-            { nome: "Só o kit", preco: 260 },
-            { nome: "Kit com balões", preco: 300 }
+            { nome: "Só o kit", preco: 260 }
         ]
     }
 ];
 
 // Peça com mais de um tamanho: troque "preco" por "tamanhos", como no Cilindro.
 const pecas = [
-    { nome: "Arco romano", descricao: "Arco alto para o fundo. Vai com capa.", foto: "img/arco-romano.jpg", preco: 80 },
-    { nome: "Arco redondo", descricao: "Arco grande para o fundo. Vai com capa.", foto: "img/arco-redondo.jpg", preco: 80 },
+    { nome: "Arco romano", descricao: "Tem 1,00 x 2,00 m. Arco alto para o fundo, vai com capa.", foto: "img/arco-romano.jpg", preco: 80 },
+    { nome: "Arco redondo", descricao: "Tem 1,50 m. Arco grande para o fundo, vai com capa.", foto: "img/arco-redondo.jpg", preco: 80 },
     {
-        nome: "Cilindro", descricao: "Vai com capa. Os três juntos saem por R$ 100.", foto: "img/cilindros-vermelhos.jpg",
+        nome: "Cilindro", descricao: "Vai com capa. Altura x boca: grande 80 x 51 cm, médio 57 x 47 cm, pequeno 44 x 39 cm.", foto: "img/cilindros-vermelhos.jpg",
         tamanhos: [
             { nome: "Grande", preco: 50 },
             { nome: "Médio", preco: 30 },
             { nome: "Pequeno", preco: 20 }
         ]
     },
-    { nome: "Arco de mesa", descricao: "Aro dourado para colocar em cima da mesa.", foto: "img/arco-de-mesa.jpg", preco: 50 },
+    { nome: "Mini arco de mesa", descricao: "Tem 50 x 50 cm. Aro dourado para colocar em cima da mesa.", foto: "img/arco-de-mesa.jpg", preco: 50 },
     { nome: "Boleira grande", descricao: "Uma boleira rosa para o bolo.", foto: "img/boleira-grande.jpg", preco: 10 },
     { nome: "Par de boleiras pequenas", descricao: "Duas boleiras rosa para os doces.", foto: "img/boleiras-pequenas.jpg", preco: 10 },
     { nome: "Par de bandejas", descricao: "Duas bandejas para os doces.", foto: "img/bandejas-rosa.jpg", preco: 10 },
-    { nome: "Vaso", descricao: "Vaso rosa. Consulte se quiser com flores.", foto: "img/vaso.jpg", preco: 10 },
-    { nome: "Arco de balões", descricao: "Balões à parte, para acrescentar à sua decoração.", foto: "img/arco-baloes.jpg", preco: 40 }
+    { nome: "Vaso", descricao: "Vaso rosa, vai com flores.", foto: "img/vaso.jpg", preco: 10 },
+    { nome: "Balões para o mini arco", descricao: "Já vão montados no mini arco de mesa. Para os arcos grandes, consulte o valor.", foto: "img/arco-baloes.jpg", preco: 40 }
 ];
 
 // Cores do arco de balões do início do site.
